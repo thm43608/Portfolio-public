@@ -1,0 +1,45 @@
+---
+title: Curriculum vitae
+---
+
+*Selected academic record, based on the September 2026 vita.*
+
+## Education
+
+| Year | Degree or credential | Institution |
+|---|---|---|
+| 2025 | Certificate, Gifted Education and Talent Development | WKU |
+| 2024 | Certificate, Data Analytics | WKU |
+| 2020 | Ed.D., Postsecondary Leadership (Higher Education and Gifted Education) | WKU |
+| 2015 | M.S., Mathematics | University of Central Florida |
+| 2012 | M.S., Mathematics | WKU |
+| 2010 | B.S., Mathematics | WKU |
+
+- Dissertation: *College choice decisions: An analysis of university honors students*.
+- Master's thesis: *Continued Radicals and Cantor Sets*.
+- Honors thesis: *Counting Locally Convex Topologies on a Totally Ordered Finite Set*.
+
+## Appointments
+
+| Years | Role | Institution |
+|---|---|---|
+| 2021–present | Assistant Director of Operations; TIP-KY Co-Director | The Center for Gifted Studies, WKU |
+| 2020–present | APSI Co-Director | WKU |
+| 2015–present | Executive Administrator | World Council for Gifted and Talented Children |
+| 2024–present | Adjunct Faculty Member | WKU |
+| 2026 | Adjunct Faculty Member | Elmbridge University |
+| 2024–present | AP Precalculus Exam Reader | ETS |
+| 2022–2025 | Part-Time Faculty Member | Gateway Community & Technical College |
+| 2021 | Part-Time Faculty Member | WKU |
+| 2012–2015 | Graduate Teaching Assistant | University of Central Florida |
+| 2011–2012 | Study Skills Coordinator | The Gatton Academy |
+
+## Selected honors
+
+- 2026 — Educational Policy Fellowship Program, Institute for Educational Leadership.
+- 2025 — Emerging Leader Award, World Council for Gifted and Talented Children.
+- 2025 — Early Leader Award, National Association for Gifted Children.
+- 2010 — WKU Hall of Distinguished Seniors.
+- 2009 — Hugh F. and Katherine A. Johnson Award in Mathematics.
+
+See [Teaching](teaching.qmd), [Research](research.qmd), [Leadership and service](service.qmd), and [Data science and innovation](innovation.qmd) for further details.
