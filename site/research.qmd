@@ -8,22 +8,41 @@ Gifted education and talent development; educational measurement; advanced cours
 
 ## Journal publications
 
-- Akdeniz, H., Clark, T., & Roberts, J. L. (2025). Can AI generate questions aligned with Bloom’s taxonomy? A framework for gifted education to support teachers. *Journal of Advanced Academics, 36*(4), 671–694. [DOI](https://doi.org/10.1177/1932202X251349917)
-- Lupkowski-Shoplik, A., Hinshaw, M., Clark, T., & Roberts, J. L. (2025). Above-level testing in K-12 schools: Lessons learned from talent search. *Gifted Child Today, 48*(4), 245–254. [DOI](https://doi.org/10.1177/10762175251352230)
-- Clark, T., Akdeniz, H., Roberts, J. L., & Breedlove, L. (2024). Impacts of a residential STEM program on increasing interest in computer science careers for gifted female students. *Gifted Education International, 40*(3), 328–346. [DOI](https://doi.org/10.1177/02614294241268310)
-- Clark, T., & Roberts, J. (2018). What are excellence gaps and how can we close them? An interview with Jonathan Plucker and Scott Peters. *Gifted and Talented International, 33*(1–2), 64–70.
-- Clark, T. T., & Richmond, T. A. (2015). The number of convex topologies on a finite totally ordered set. *Involve, 8*(1), 25–32.
-- Clark, T. T., & Richmond, T. A. (2014). Cantor sets arising from continued radicals. *The Ramanujan Journal, 33*(3), 315–327.
-- Clark, T. T., & Richmond, T. A. (2010). Collections of mutually disjoint convex subsets of a totally ordered set. *Fibonacci Quarterly, 48*(1), 77–79.
+::: {.apa-references}
+Akdeniz, H., Clark, T., & Roberts, J. L. (2025). Can AI generate questions aligned with Bloom’s taxonomy? A framework for gifted education to support teachers. *Journal of Advanced Academics, 36*(4), 671–694. <https://doi.org/10.1177/1932202X251349917>
 
-## Professional publications and conference proceedings
+Clark, T., Akdeniz, H., Roberts, J. L., & Breedlove, L. (2024). Impacts of a residential STEM program on increasing interest in computer science careers for gifted female students. *Gifted Education International, 40*(3), 328–346. <https://doi.org/10.1177/02614294241268310>
 
-- Clark, T., Roberts, J. L., & Breedlove, L. (2024). Preparing high-ability students for college: Enrichment and acceleration experiences. *Parenting for High Potential, 13*(3), 11–14.
-- McDaniel, K., & Clark, T. (2023). Partnerships and projects: An effector of change in the middle school science classroom. *Proceedings of ICERI*, 1307–1311. [DOI](https://doi.org/10.21125/iceri.2023.0432)
-- Roberts, J. L., Clark, T., Makel, M., & Pei, M. (2023). Making choices for summer programming. *Parenting for High Potential, 12*(2), 4–8.
-- Clark, T., & Roberts, J. L. (2022). The Gatton Academy: A residential STEM program. *Proceedings of the 12th International Group for Mathematical Creativity and Giftedness*, 122–127.
-- Clark, T. (2022, August). Global principles for professional learning in gifted education. *KAGE Update*.
-- Clark, T. (2016). International meeting report: Underrepresented groups in the United States. *ECHA News, 30*(1), 21.
+Clark, T., & Roberts, J. (2018). What are excellence gaps and how can we close them? An interview with Jonathan Plucker and Scott Peters. *Gifted and Talented International, 33*(1–2), 64–70. <https://doi.org/10.1080/15332276.2019.1656565>
+
+Clark, T. T., & Richmond, T. A. (2010). Collections of mutually disjoint convex subsets of a totally ordered set. *Fibonacci Quarterly, 48*(1), 77–79. <https://doi.org/10.1080/00150517.2010.12428132>
+
+Clark, T. T., & Richmond, T. A. (2014). Cantor sets arising from continued radicals. *The Ramanujan Journal, 33*(3), 315–327. <https://doi.org/10.1007/s11139-012-9457-8>
+
+Clark, T. T., & Richmond, T. A. (2015). The number of convex topologies on a finite totally ordered set. *Involve, 8*(1), 25–32. <https://doi.org/10.2140/involve.2015.8.25>
+
+Lupkowski-Shoplik, A., Hinshaw, M., Clark, T., & Roberts, J. L. (2025). Above-level testing in K-12 schools: Lessons learned from talent search. *Gifted Child Today, 48*(4), 245–254. <https://doi.org/10.1177/10762175251352230>
+:::
+
+## Professional publications
+
+::: {.apa-references}
+Clark, T. (2016). International meeting report: Underrepresented groups in the United States. *ECHA News, 30*(1), 21.
+
+Clark, T. (2022, August). Global principles for professional learning in gifted education. *KAGE Update*.
+
+Clark, T., Roberts, J. L., & Breedlove, L. (2024). Preparing high-ability students for college: Enrichment and acceleration experiences. *Parenting for High Potential, 13*(3), 11–14. <https://www.wku.edu/gifted/resources/nagc_php_sept2024.pdf>
+
+Roberts, J. L., Clark, T., Makel, M., & Pei, M. (2023). Making choices for summer programming. *Parenting for High Potential, 12*(2), 4–8. <https://www.wku.edu/gifted/students/nagcarticlejune2023.pdf>
+:::
+
+## Published conference proceedings
+
+::: {.apa-references}
+Clark, T., & Roberts, J. L. (2022). The Gatton Academy: A residential STEM program. In *Proceedings of the 12th International Group for Mathematical Creativity and Giftedness* (pp. 122–127). <https://d-nb.info/1268386723/34>
+
+McDaniel, K., & Clark, T. (2023). Partnerships and projects: An effector of change in the middle school science classroom. In *ICERI2023 proceedings* (pp. 1307–1311). IATED. <https://doi.org/10.21125/iceri.2023.0432>
+:::
 
 ## Funded grants and sponsored projects
 
