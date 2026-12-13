@@ -64,13 +64,198 @@ Amounts are total project funding reported in the vita, not personal awards or s
 
 Research themes include access to advanced coursework, above-level assessment, honors student characteristics, and AI-generated instructional materials for diverse learners.
 
+## Submitted manuscripts
+
+::: {.apa-references}
+Clark, T., Akdeniz, H., Roberts, J. L., Evans, M., & Schaeffer, B. (n.d.). *Early indicators of twice-exceptionality: Perspectives of parents* [Manuscript submitted for publication].
+
+Roberts, J. L., & Clark, T. (n.d.). *Summer and weekend programs: Gifted service options outside the school day* [Book chapter submitted for publication]. In L. Shavanina (Ed.), *International handbook on giftedness* (2nd ed.). Springer.
+:::
+
+## Manuscripts in preparation
+
+::: {.apa-references}
+Hughes, C., & Clark, T. (n.d.). *Flipping Bloom’s taxonomy: A model for using AI* [Manuscript in preparation].
+
+Odom-Bartel, R., Andrei, E., Clark, T., & Hughes, C. E. (n.d.). *Pedagogical fluency without pedagogical integration: A human-centered analysis of AI-generated lesson plans through diverse-learner lenses* [Manuscript in preparation].
+:::
+
+## Edited volumes and book chapters in preparation
+
+::: {.apa-references}
+Roberts, J. L., & Clark, T. (Eds.). (n.d.). *A practical guide to sparking student creativity* [Edited volume in preparation].
+
+Roberts, J. L., Clark, T., & Tassell, J. L. (Eds.). (n.d.). *Identification of gifted and talented students: An educator’s guide to practical strategies* [Edited volume in preparation].
+
+Clark, T., & Brulles, D. (n.d.). *Identifying high ability in context: Practical strategies for using local norms* [Book chapter in preparation]. In *Identification of gifted and talented students: An educator’s guide to practical strategies*.
+
+Clark, T., & Roberts, J. L. (n.d.). *Identifying gifted leaders* [Book chapter in preparation]. In *Identification of gifted and talented students: An educator’s guide to practical strategies*.
+
+Clark, T., & Roberts, J. L. (n.d.). *Creativity through the domains: Importance of viewing creativity as domain-specific for student growth* [Book chapter in preparation]. In *A practical guide to sparking student creativity*.
+:::
+
+*Statuses reflect the September 2026 vita and are subject to update. These works are not counted as published scholarship.*
+
 ## Selected scholarly presentations
 
-- 2026 — Wallace Symposium on Talent Development, Iowa City: AI-generated lesson plans, Bloom’s taxonomy, and Kentucky advanced coursework legislation (poster).
-- 2026 — European Council for High Ability, Dublin: talent development in STEM (discussant), talent development across stages and ages (symposium lead), and AI-generated lesson plans.
-- 2025 — WCGTC World Conference, Braga: AI in gifted education, talent development and creativity (preconference workshop).
-- 2024 — European Council for High Ability, Thessaloniki: TIP-KY and above-level assessment.
-- 2024 — Asia-Pacific Conference on Giftedness, Takamatsu: talent search and AI for differentiation.
-- 2013 — Joint Mathematics Meetings, San Diego: continued radicals and Cantor sets.
+### International
 
-<!-- Complete bibliography and verify book, special issue and manuscript statuses before publication. -->
+::: {.apa-references}
+Odom-Bartel, R., Hughes-Lynch, C. E., Clark, T., Andrei, E., & Gagich, M. (2026, October 19–20). *AI competencies: Teaching reasoning, verification, and ethical use across disciplines*. Teaching and Learning with AI in Europe Conference, Breda, Netherlands. (Contributed to development; not a presenter.)
+
+Ketscher, L., Ziegler, A., Behrens, W., Stoeger, H., & Clark, T. (2026, August). *Talent development in STEM – Novel theoretical approaches* [Symposium discussant]. European Council for High Ability, Dublin, Ireland.
+
+Clark, T., Dunne, O., Reid, C., & Bicakci, M. (2026, August). *Talent development in all stages and ages* [Symposium lead]. European Council for High Ability, Dublin, Ireland.
+
+Clark, T., Hughes, C., & Odom-Bartel, R. (2026, August). *Evaluating AI-generated lesson plans for gifted and twice-exceptional learners*. European Council for High Ability, Dublin, Ireland.
+
+Clark, T. (2025). *The power of AI in transforming gifted education, talent development, and creativity* [Preconference workshop]. World Council for Gifted and Talented Children World Conference, Braga, Portugal.
+
+Hughes, C., Clark, T., & Dunne, O. (2025). *Gifted intelligence meets artificial intelligence: Global innovations in education* [Panel discussion]. World Council for Gifted and Talented Children World Conference, Braga, Portugal.
+
+Clark, T., Hughes, C., & Ronksley-Pavia, M. (2025). *Gifted education in the age of AI* [Webinar]. World Council for Gifted and Talented Children.
+
+Clark, T., & Roberts, J. L. (2024). *Talent Identification Program of Kentucky: Using above-level assessment to support gifted learners*. European Council for High Ability Conference, Thessaloniki, Greece.
+
+Clark, T., & Roberts, J. L. (2024). *Talent search: Finding and serving talent*. Asia-Pacific Conference on Giftedness, Takamatsu City, Japan.
+
+Clark, T., & Roberts, J. L. (2024). *Using artificial intelligence to differentiate for gifted students*. Asia-Pacific Conference on Giftedness, Takamatsu City, Japan.
+
+McDaniel, K., Clark, T., & Roberts, J. L. (2024). *Transforming science learning environments for gifted students through implementation of community-based projects*. Asia-Pacific Conference on Giftedness, Takamatsu City, Japan.
+
+Therrien, A., & Clark, T. (2024). *Gifted adults from 4 continents: What do they do, think, and feel?* Asia-Pacific Conference on Giftedness, Takamatsu City, Japan.
+
+McDaniel, K., & Clark, T. (2023). *Partnerships and projects: An effector of change in the middle school science classroom*. International Conference of Education, Research and Innovation, Seville, Spain.
+
+Clark, T. (2023). *Unlocking potential: Exploring the world of gifted education through WCGTC’s projects, products, and global principles* [Invited virtual presentation]. WEBDIDACTICA Education Conference Series, Dan Voiculescu Foundation for the Development of Romania.
+
+Clark, T., Roberts, J. L., Wilson, J., & Joyce, E. (2023). *TIP-KY: Finding and serving talent*. World Council for Gifted and Talented Children World Conference [Virtual].
+
+Clark, T., & Roberts, J. L. (2023). *Initiating and implementing a talent search*. European Council for High Ability Thematic Conference, Haifa, Israel [Virtual].
+
+Roberts, J. L., & Clark, T. (2022). *The importance of social/emotional learning* [Invited virtual presentation]. WEBDIDACTICA Education Conference Series, Dan Voiculescu Foundation for the Development of Romania.
+
+Roberts, J. L., & Clark, T. (2022). *Extracurricular opportunities for talent development* [Invited virtual presentation]. WEBDIDACTICA Education Conference Series, Dan Voiculescu Foundation for the Development of Romania.
+
+Clark, T., & Roberts, J. L. (2022). *The Gatton Academy: A residential STEM high school*. International Group for Mathematical Creativity and Giftedness 12th Conference, Las Vegas, NV.
+
+Phelps, C., Brazzolotto, M., Clark, T., & Roberts, J. L. (2022). *Incorporating the 10 global principles for professional learning in gifted education: Teacher self-assessment of competencies*. European Council for High Ability, The Hague, Netherlands.
+
+Roberts, J. L., van Gerven, E., & Clark, T. (2022). *Global principles for professional learning in gifted education*. European Council for High Ability, The Hague, Netherlands.
+
+Clark, T., & Roberts, J. L. (2022). *Talent Identification Program of Kentucky: Finding and serving potential*. European Council for High Ability, The Hague, Netherlands.
+
+Clark, T., & Roberts, J. L. (2022). *Talent Identification Program of Kentucky: Finding and serving talent*. Asia-Pacific Conference on Giftedness, Taipei, Taiwan [Virtual].
+
+Roberts, J. L., & Clark, T. (2021). *Current status of twice-exceptional students: A follow-up study of law and policy in the United States*. European Council for High Ability [Virtual].
+
+VanTassel-Baska, J., Roberts, J. L., Hertzog, N., Clark, T., & MacFarlane, B. (2021). *Specialized schools for high-ability learners: Delivering advanced educational programs* [Panel moderator]. European Council for High Ability [Virtual].
+
+Clark, T. (2021). *College choice processes of honors college students* [Invited virtual presentation]. International Research on Giftedness Seminar Course, Universität Leipzig.
+
+Clark, T., & Roberts, J. L. (2020). *The Gatton Academy: A residential STEM school for gifted students*. Asia-Pacific Conference on Giftedness, Daegu, South Korea [Virtual].
+
+Roberts, J. L., & Clark, T. (2020). *Teachers: Removing the learning ceiling* [Invited virtual presentation]. Turkish Gifted and Talented Education, Culture, Health, Superior Foundation and College, Ankara, Turkey.
+
+Roberts, J. L., & Clark, T. (2019). *Using authentic research projects to encourage creative thinking in high school students*. European Council for High Ability 1st Thematic Conference, Dubrovnik, Croatia.
+
+Clark, T., & Roberts, J. (2018). *A statewide STEM high school*. Asia-Pacific Conference on Giftedness, Bangkok, Thailand.
+
+Clark, T., & Roberts, J. (2018). *National STEM Scholars: Opportunities for middle school science teachers in the United States*. European Council for High Ability Conference, Dublin, Ireland.
+
+Roberts, J. L., Inman, T. F., & Clark, T. (2018). *Reducing and perhaps eliminating excellence gaps*. European Council for High Ability Conference, Dublin, Ireland.
+
+Clark, T. (2016). *International meeting* [Panel discussion]. European Council for High Ability Conference, Vienna, Austria.
+
+Roberts, J. L., & Clark, T. (2016). *Experiential learning: The hallmark of The Gatton Academy*. European Council for High Ability Conference, Vienna, Austria.
+:::
+
+### National
+
+::: {.apa-references}
+Hughes, C., Clark, T., Andrei, E., & Odom-Bartel, R. (2026, May). *Beyond the average learner: AI-generated lesson plans for gifted education and learners with additional needs*. Wallace Symposium on Talent Development, Iowa City, IA.
+
+Clark, T., & Roberts, J. L. (2026, May). *Can AI generate questions aligned with Bloom’s taxonomy? A framework for gifted education to support teachers*. Wallace Symposium on Talent Development, Iowa City, IA.
+
+Clark, T., & Roberts, J. L. (2026, May). *Perspectives of gifted coordinators in Kentucky on advanced coursework legislation* [Poster presentation]. Wallace Symposium on Talent Development, Iowa City, IA.
+
+Hughes, C., & Clark, T. (2025). *Flipping the triangle: Preparing gifted students for AI by inverting Bloom’s taxonomy*. National Association for Gifted Children Annual Convention, Pittsburgh, PA.
+
+Hughes, C., Calvert, E., & Clark, T. (2025). *Brain gains: AI for boosting strengths and success* [Webinar]. Council for Exceptional Children.
+
+Clark, T., & Joyce, E. (2025). *Navigating new frontiers: AI in gifted education*. Gift-a-Palooza [Virtual].
+
+Clark, T., Roberts, J. L., & Hafenstein, N. (2024). *Empowering educators: Global principles for professional learning in gifted education*. National Association for Gifted Children Annual Convention, Seattle, WA.
+
+Joyce, E., & Clark, T. (2024). *To infinity and beyond! Learn to create a virtual universe that engages and inspires learners*. National Association for Gifted Children Annual Convention, Seattle, WA.
+
+Roberts, J. L., Akdeniz, H., & Clark, T. (2024). *Navigating parenthood with preschool potentially twice-exceptional children*. Wallace Symposium, Storrs, CT.
+
+Clark, T., Roberts, J. L., Corwith, S., Hinshaw, M., & Shoplik, A. (2023, November). *Talent search models: Where are we now?* [Signature session]. National Association for Gifted Children Annual Convention, Orlando, FL.
+
+Roberts, J. L., Akedeniz, H., Clark, T., Evans, M., Schaeffer, B., & Wright, J. (2023, November). *Early indicators of twice-exceptionality: Perspectives of parents*. National Association for Gifted Children Annual Convention, Orlando, FL.
+
+Roberts, J. L., Hafenstein, N. L., Gallagher, S. A., Clark, T., Phelps, C. L., Lin, J., & Steffens, K. R. (2022). *Global principles for professional learning in gifted education*. National Association for Gifted Children Annual Convention, Indianapolis, IN.
+
+Roberts, J. L., & Clark, T. (2020). *Current status of twice-exceptional students: A follow-up study of law and policy in the U.S.* National Association for Gifted Children [Virtual].
+
+Clark, T., & Roberts, J. L. (2016). *Global gifted information: How countries compare in approaches to gifted young people*. National Association for Gifted Children Annual Convention, Orlando, FL.
+
+Clark, T. (2013). *Continued radicals and Cantor sets*. Annual AMS and MAA Joint Meeting, San Diego, CA.
+:::
+
+### State and local
+
+::: {.apa-references}
+Clark, T. (2026, February). *Using local norms to identify your students*. Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Roberts, J. L., & Clark, T. (2026, February). *The importance of advanced coursework*. Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Clark, T., & Tassell, J. L. (2026, February). *How to use AI to foster big dreams for Kentucky’s bright minds* [Workshop]. Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Clark, T. (2026). *Local norms: What are they and how do we use them?* Green River Regional Educational Cooperative G/T Network, Bowling Green, KY.
+
+Clark, T. (2025). *Start with why – SWOT analysis*. The Center for Gifted Studies Victoria Fellows, Bowling Green, KY.
+
+Clark, T., & Joyce, E. (2025). *Navigating new frontiers: AI’s impact on gifted and talented education* [Workshop]. Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Joyce, E., & Clark, T. (2024). *To infinity and beyond! Learn to create a virtual universe that engages and inspires learners*. Kentucky Science Teachers Association Annual Conference, Bowling Green, KY.
+
+Clark, T. (2024). *Grouping for instructional purposes*. The Center for Gifted Studies Victoria Fellows, Bowling Green, KY.
+
+Clark, T., & Roberts, J. L. (2024). *Identifying and serving talent through TIP-KY*. Tennessee Association for the Gifted Annual Conference, Franklin, TN.
+
+Clark, T. (2024). *Talent search: Finding and serving talent*. Kentucky Gifted Education Update [Virtual].
+
+Clark, T. (2024). *What story does your data tell?* Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Roberts, J. L., & Clark, T. (2024). *Advocacy: How, where, when, and why* [Invited preconference workshop]. Arkansans for Gifted and Talented Education Annual Conference, Hot Springs, AR.
+
+Wilson, J., Clark, T., & Joyce, E. (2024). *Seeing & serving our gifted & talented*. Green River Regional Educational Cooperative G/T Network, Bowling Green, KY.
+
+Roberts, J. L., Clark, T., & Joyce, E. (2023). *Success for students who never had to struggle*. WKU Professional Development Day, Bowling Green, KY.
+
+Clark, T., & Evans, M. (2023). *The excellence gap: Diving into the data*. The Center for Gifted Studies Principals Cohort, Bowling Green, KY.
+
+Roberts, J. L., & Clark, T. (2022). *Professional learning opportunities for gifted education and talent development*. Oklahoma Association for the Gifted, Creative, and Talented [Virtual].
+
+Roberts, J. L., Clark, T., Wilson, J., & Joyce, E. (2022). *Identifying and serving talent through TIP-KY*. Kentucky Association for Gifted Education [Virtual].
+
+Clark, T., & Roberts, J. L. (2021). *Talent Identification Program of Kentucky (TIP-KY)*. The Center for Gifted Studies Principals Cohort, Bowling Green, KY.
+
+Clark, T., & Roberts, J. L. (2021). *Behind the scenes: World Council for Gifted and Talented Children* [Invited virtual presentation]. University of Central Florida Faculty Advocates for Advanced and Gifted Education.
+
+Roberts, J. L., Inman, T., & Clark, T. (2021). *Talent search in Kentucky 2.0*. Kentucky Association for Gifted Education [Virtual].
+
+Clark, T., & Sheffield, J. (2018). *The nuts and bolts of calculating local norms*. Kentucky Association for Gifted Education Conference, Lexington, KY.
+
+Clark, T., & Sheffield, J. (2017). *Identifying gifted students from underrepresented populations*. Kentucky Association for Gifted Education Conference, Lexington, KY.
+
+Clark, T. (2016). *Cultivating talent in culturally and linguistically diverse learners* [Poster]. Kentucky Association for Gifted Education Annual Conference, Lexington, KY.
+
+Clark, T. (2010). *Collections of mutually disjoint convex subsets of a totally ordered set*. Kentucky Mathematical Association of America Annual Meeting, Lexington, KY.
+
+Clark, T. (2010). *Fibonacci numbers and collections of mutually disjoint convex subsets of a totally ordered set*. Annual AMS and MAA Joint Meeting, San Francisco, CA.
+
+Clark, T. (2009). *A 3-D approach to a trig identity*. Kentucky Mathematical Association of America Annual Meeting, Frankfort, KY.
+:::
