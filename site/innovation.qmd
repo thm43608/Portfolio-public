@@ -1,0 +1,22 @@
+---
+title: Data science and innovation
+---
+
+## Applied educational analytics
+
+My academic background includes two master's degrees in mathematics and a certificate in data analytics.
+
+| Year | Project |
+|---|---|
+| 2026 | [Access to middle school Algebra I in Kentucky](https://people.wku.edu/tyler.clark/algebra1/2024-25/index.html) |
+| 2025 | [NAEP advanced performance data](https://thm43608.github.io/naep24/) |
+| 2025 | [Primary talent pool selection discrepancies](https://thm43608.github.io/ptp_difference_map_22_23_school_year/) |
+| 2024 | [Local norms calculator](https://tylerclark.shinyapps.io/local_norms_calculator/) |
+| 2023 | [Kentucky excellence gaps visualization](https://public.tableau.com/app/profile/tyler.clark7047/viz/KYExcellenceGapsVisualizationAY2021-2022/CombinedBars) |
+| 2023 | [Exploring School Data](https://www.wku.edu/gifted/data/) |
+
+Project links from the September 2026 vita; independent verification pending.
+
+## Interdisciplinary research interests
+
+Educational data science, psychometrics, policy analytics, research software, responsible AI and reproducible quantitative methods.
