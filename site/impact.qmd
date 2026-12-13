@@ -2,20 +2,95 @@
 title: Institutional and educational impact
 ---
 
-## Talent development
+My work connects educational research, program leadership, and applied analytics to expand learning opportunities for gifted and talented students. The examples below distinguish my individual roles from the collective reach of programs and research teams.
 
-Co-direction of TIP-KY since 2021; student program planning since 2015, including SCATS, VAMPY, Super Saturdays and other enrichment programs.
+## National policy and research leadership
 
-## Educator development
+### State of the States in Gifted Education (2026–2027)
 
-Co-direction of Advanced Placement Summer Institutes since 2020, educator program planning since 2015, and project management of the National STEM Scholar Program since 2016.
+**Role:** Lead researcher | **Partners:** National Association for Gifted Children (NAGC) and Council of State Directors of Programs for the Gifted (CSDPG) | **Status:** In progress
 
-## Research and policy
+The Center for Gifted Studies at WKU was selected as the research partner for the next edition of this national report. I serve as lead researcher on a team with Julia Link Roberts and Tugce Karatas. Our work includes improving the survey instruments, analyzing state-level data, conducting supplemental research, and preparing the report. The team is also exploring interactive visualizations to make state policy and practice comparisons more accessible.
 
-Research and analytical projects concerning advanced coursework access, above-level assessment, local norms and excellence gaps.
+The project examines identification, funding, policies, and services for gifted learners. The report is anticipated in 2027, with dissemination planned through publications, presentations, and other resources, including the 2027 NAGC annual convention.
 
-## Professional reach
+[WKU announcement — November 30, 2026](https://www.wku.edu/gifted/about/news/index.php?articleid=13376&view=article).
 
-International conference leadership, presentations and service through WCGTC and other gifted education organizations.
+The series dates to the 1998–1999 school year. Its intended audiences include researchers, educators, policymakers, and advocates. This partnership brings WKU into a continuing national conversation about how states support advanced learners. Findings and subsequent policy effects are not yet available.
 
-<!-- Add documented participation, geographic reach, outcomes and individual contributions. -->
+### Kentucky advanced coursework and identification
+
+My work on access to middle school Algebra I, above-level assessment, and local norms focuses on identifying differences in opportunity and making educational data useful to practitioners. The public projects below offer concrete examples of research translation.
+
+- [Access to middle school Algebra I in Kentucky](https://people.wku.edu/tyler.clark/algebra1/2024-25/index.html)
+- [Local norms calculator](https://tylerclark.shinyapps.io/local_norms_calculator/)
+- [NAEP advanced performance data](https://thm43608.github.io/naep24/)
+- [Primary talent pool selection discrepancies](https://thm43608.github.io/ptp_difference_map_22_23_school_year/)
+
+In 2026, I was also selected for the Institute for Educational Leadership's Education Policy Fellowship Program. [WKU announcement](https://www.wku.edu/news/articles/index.php?articleid=12890&view=article).
+
+## Student access and talent development
+
+As TIP-KY co-director (2021–present), I help lead above-level assessment and talent identification efforts. Since 2015, I have contributed to planning educational programs including SCATS, VAMPY, Super Saturdays, Camp Explore, Camp Innovate, Camp Discover, and Virtual Discovery.
+
+### Selected documented program reach, 2026
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+## 400+
+
+Students honored at the TIP-KY spring ceremony.
+
+[May 22, 2026 — WKU](https://www.wku.edu/news/articles/index.php?articleid=13110&view=article)
+:::
+
+::: {.portfolio-card}
+## 400+
+
+Participants in Fall Super Saturdays.
+
+[November 2026 — WKU](https://www.wku.edu/news/articles/index.php?articleid=13322&view=article)
+:::
+
+::: {.portfolio-card}
+## 100
+
+Campers in the 44th annual SCATS.
+
+[June 23, 2026 — WKU](https://www.wku.edu/news/articles/index.php?articleid=13149&view=article)
+:::
+::::
+
+These are collective program participation figures, not individually attributable outcomes. The figures should not be added together because participants may overlap.
+
+## Educator development and STEM partnerships
+
+- **Advanced Placement Summer Institute:** Co-director since 2020, with institutes in Bowling Green, St. Louis, and Tours, France; College Board APSI Advisory Panel service since 2018.
+- **National STEM Scholar Program:** Project manager since 2016, supporting professional learning for middle school science teachers.
+- **IdeaFestival Bowling Green:** Planning committee chair since 2025, building on prior co-chair and committee roles.
+- **INSIGHT:** Co-principal investigator on the 2025–2027 WKU Top Grant project ($100,000 total award), connecting STEM innovation and hands-on training across disciplines.
+- **Project Launch Plus:** Co-investigator on the 2021–2025 U.S. Department of Education project ($1,698,850 total award).
+
+See [research and scholarship](research.qmd) for the full selected funding record.
+
+## Graduate research and scholarly development
+
+My teaching and research committee work supports the development of future educators and researchers. The September 2026 vita records 13 graduate research committee appointments, including Ed.D. and Psy.D. dissertations and Ed.S. projects. Topics span identification, equitable access, mathematics differentiation, and educator perceptions.
+
+See [teaching and mentorship](teaching.qmd) for course and committee details.
+
+## International disciplinary leadership
+
+As Executive Administrator of the World Council for Gifted and Talented Children since 2015, I contribute to international professional communication, conference planning, and scholarly exchange. My roles include editing *World Gifted*, facilitating the Global Principles for Professional Learning committee (2019–2021), and World Conference committee leadership.
+
+I also contribute to national and statewide professional organizations, editorial review, and research dissemination. In 2025, NAGC and WCGTC recognized my professional leadership through their early and emerging leader awards.
+
+[WKU announcement on the two leadership awards](https://www.wku.edu/news/articles/index.php?articleid=12638&view=article). See [leadership and service](service.qmd) for additional roles.
+
+## Applied data science and research translation
+
+My mathematics and data analytics background supports research tools that make complex educational information accessible. The [data science and innovation page](innovation.qmd) brings together six public-facing projects documented in my vita. These outputs complement conventional scholarship by providing resources for educators and researchers; usage and downstream impact have not yet been quantified.
+
+## Looking ahead
+
+The State of the States project offers an opportunity to connect gifted education policy, quantitative research, and public-facing data science. Future impact will be documented through completed research products, dissemination, educational partnerships, and evidence of how practitioners and policymakers use the findings.
