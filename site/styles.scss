@@ -13,3 +13,6 @@ $font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI
 .portfolio-card { border: 1px solid #ddd; border-top: 3px solid #a71930; border-radius: .5rem; padding: 1rem 1.25rem; }
 .portfolio-card h2 { font-size: 1.25rem; margin-top: .25rem; }
 a:focus-visible { outline: 3px solid #184f83; outline-offset: 4px; }
+
+/* APA reference lists: half-inch hanging indent, no bullets. */
+.apa-references p { padding-left: 0.5in; text-indent: -0.5in; margin-bottom: 1rem; overflow-wrap: anywhere; }
