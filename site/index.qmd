@@ -15,6 +15,22 @@ Assistant Director of Operations, The Center for Gifted Studies, Western Kentuck
 My professional interests connect gifted education and talent development, educational leadership, quantitative research and data-informed decision-making.
 :::
 
+## Professional profiles
+
+[ORCID](https://orcid.org/0000-0002-1298-6028) · [LinkedIn](https://www.linkedin.com/in/tylerclark12) · [ResearchGate](https://www.researchgate.net/profile/Tyler-Clark-26) · [WKU staff profile](https://www.wku.edu/gifted/about/staff/thomas_clark) · [GitHub](https://github.com/thm43608) · [Professional website](https://tylerclark12.com/)
+
+## Featured research initiative
+
+::: {.portfolio-card}
+### State of the States in Gifted Education
+
+**Lead researcher · National research partnership · 2026–2027**
+
+WKU's Center for Gifted Studies was selected by NAGC and CSDPG as research partner for the next national report. The project connects gifted education policy, quantitative research, and accessible data dissemination.
+
+[Learn more about the project](impact.qmd#national-policy-and-research-leadership) · [Read WKU's November 30 announcement](https://www.wku.edu/gifted/about/news/index.php?articleid=13376&view=article)
+:::
+
 :::: {.portfolio-grid}
 ::: {.portfolio-card}
 ## [Teaching](teaching.qmd)
