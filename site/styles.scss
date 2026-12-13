@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$primary: #a71930;
+$body-color: #24272b;
+$link-color: #a71930;
+$navbar-bg: #a71930;
+$navbar-fg: #ffffff;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+/*-- scss:rules --*/
+.hero { padding: 2.5rem 0 2rem; border-bottom: 1px solid #ddd; margin-bottom: 2rem; }
+.hero h2 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.04em; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-weight: 650; font-size: .78rem; color: #a71930; }
+.portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 15rem),1fr)); gap: 1rem; margin-block: 1.5rem; }
+.portfolio-card { border: 1px solid #ddd; border-top: 3px solid #a71930; border-radius: .5rem; padding: 1rem 1.25rem; }
+.portfolio-card h2 { font-size: 1.25rem; margin-top: .25rem; }
+a:focus-visible { outline: 3px solid #184f83; outline-offset: 4px; }
