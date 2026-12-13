@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Tyler Clark, Ed.D."
+  search: true
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Scholarship
+        href: research.qmd
+      - text: Leadership & Service
+        href: service.qmd
+      - text: Data & Innovation
+        href: innovation.qmd
+      - text: Impact
+        href: impact.qmd
+  page-footer:
+    left: "Tyler Clark, Ed.D. | Academic portfolio"
+    right: "Personal academic website"
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    lang: en
