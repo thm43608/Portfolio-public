@@ -1,0 +1,57 @@
+---
+title: Research and scholarship
+---
+
+## Research interests
+
+Gifted education and talent development; educational measurement; advanced coursework access; artificial intelligence in education; mathematics and quantitative educational research.
+
+## Journal publications
+
+- Akdeniz, H., Clark, T., & Roberts, J. L. (2025). Can AI generate questions aligned with Bloom’s taxonomy? A framework for gifted education to support teachers. *Journal of Advanced Academics, 36*(4), 671–694. [DOI](https://doi.org/10.1177/1932202X251349917)
+- Lupkowski-Shoplik, A., Hinshaw, M., Clark, T., & Roberts, J. L. (2025). Above-level testing in K-12 schools: Lessons learned from talent search. *Gifted Child Today, 48*(4), 245–254. [DOI](https://doi.org/10.1177/10762175251352230)
+- Clark, T., Akdeniz, H., Roberts, J. L., & Breedlove, L. (2024). Impacts of a residential STEM program on increasing interest in computer science careers for gifted female students. *Gifted Education International, 40*(3), 328–346. [DOI](https://doi.org/10.1177/02614294241268310)
+- Clark, T., & Roberts, J. (2018). What are excellence gaps and how can we close them? An interview with Jonathan Plucker and Scott Peters. *Gifted and Talented International, 33*(1–2), 64–70.
+- Clark, T. T., & Richmond, T. A. (2015). The number of convex topologies on a finite totally ordered set. *Involve, 8*(1), 25–32.
+- Clark, T. T., & Richmond, T. A. (2014). Cantor sets arising from continued radicals. *The Ramanujan Journal, 33*(3), 315–327.
+- Clark, T. T., & Richmond, T. A. (2010). Collections of mutually disjoint convex subsets of a totally ordered set. *Fibonacci Quarterly, 48*(1), 77–79.
+
+## Professional publications and conference proceedings
+
+- Clark, T., Roberts, J. L., & Breedlove, L. (2024). Preparing high-ability students for college: Enrichment and acceleration experiences. *Parenting for High Potential, 13*(3), 11–14.
+- McDaniel, K., & Clark, T. (2023). Partnerships and projects: An effector of change in the middle school science classroom. *Proceedings of ICERI*, 1307–1311. [DOI](https://doi.org/10.21125/iceri.2023.0432)
+- Roberts, J. L., Clark, T., Makel, M., & Pei, M. (2023). Making choices for summer programming. *Parenting for High Potential, 12*(2), 4–8.
+- Clark, T., & Roberts, J. L. (2022). The Gatton Academy: A residential STEM program. *Proceedings of the 12th International Group for Mathematical Creativity and Giftedness*, 122–127.
+- Clark, T. (2022, August). Global principles for professional learning in gifted education. *KAGE Update*.
+- Clark, T. (2016). International meeting report: Underrepresented groups in the United States. *ECHA News, 30*(1), 21.
+
+## Funded grants and sponsored projects
+
+Amounts are total project funding reported in the vita, not personal awards or salary.
+
+| Period | Project | Sponsor | Role | Amount |
+|---|---|---|---|---:|
+| 2025–2027 | INSIGHT – Incubator for Next-Gen STEM Innovation, Growth, and Hands-On Training | WKU Top Grant Program | Co-PI | $100,000 |
+| 2016–present | National STEM Scholar Program | National Stem Cell Foundation | Project Manager | $1,200,000 |
+| 2025–2026 | Relationships Between Openness to Experience and Overexcitabilities in Honors College Students | Mensa | PI | $2,500 |
+| 2025–2026 | Inspiring Young Psychologists through Residential Summer Programming | APA | Co-PI | $15,000 |
+| 2021–2025 | Project Launch Plus | U.S. Department of Education | Co-Investigator | $1,698,850 |
+| 2018–2021 | Summer Study Grants | Qatar Foundation International | Co-Author | $87,600 |
+| 2020 | WKU Graduate Research Grant | WKU | Author and PI | $625 |
+| 2019 | Rhea P. Lazarus Scholars | Gheens Foundation | Co-Author | $20,000 |
+| 2017–2018 | Nazi Germany and the Holocaust Mural Project | Jewish Heritage Fund for Excellence | Co-Author | $72,000 |
+
+## Research in progress
+
+Research themes include access to advanced coursework, above-level assessment, honors student characteristics, and AI-generated instructional materials for diverse learners.
+
+## Selected scholarly presentations
+
+- 2026 — Wallace Symposium on Talent Development, Iowa City: AI-generated lesson plans, Bloom’s taxonomy, and Kentucky advanced coursework legislation (poster).
+- 2026 — European Council for High Ability, Dublin: talent development in STEM (discussant), talent development across stages and ages (symposium lead), and AI-generated lesson plans.
+- 2025 — WCGTC World Conference, Braga: AI in gifted education, talent development and creativity (preconference workshop).
+- 2024 — European Council for High Ability, Thessaloniki: TIP-KY and above-level assessment.
+- 2024 — Asia-Pacific Conference on Giftedness, Takamatsu: talent search and AI for differentiation.
+- 2013 — Joint Mathematics Meetings, San Diego: continued radicals and Cantor sets.
+
+<!-- Complete bibliography and verify book, special issue and manuscript statuses before publication. -->
