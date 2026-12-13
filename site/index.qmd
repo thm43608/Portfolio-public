@@ -1,0 +1,55 @@
+---
+title: "Academic portfolio"
+toc: false
+---
+
+::: {.hero}
+::: {.eyebrow}
+Education · Research · Innovation
+:::
+
+## Tyler Clark, Ed.D.
+
+Assistant Director of Operations, The Center for Gifted Studies, Western Kentucky University
+
+My professional interests connect gifted education and talent development, educational leadership, quantitative research and data-informed decision-making.
+:::
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+## [Teaching](teaching.qmd)
+
+Instruction, mentorship and curriculum development.
+:::
+
+::: {.portfolio-card}
+## [Research & scholarship](research.qmd)
+
+Research interests and scholarly projects.
+:::
+
+::: {.portfolio-card}
+## [Leadership & service](service.qmd)
+
+Institutional and professional contributions.
+:::
+
+::: {.portfolio-card}
+## [Data science & innovation](innovation.qmd)
+
+Applied quantitative methods and research infrastructure.
+:::
+
+::: {.portfolio-card}
+## [Impact](impact.qmd)
+
+Educational access, program evaluation and institutional contributions.
+:::
+
+::: {.portfolio-card}
+## [Curriculum vitae](cv.qmd)
+
+Academic and professional record.
+:::
+
+::::
